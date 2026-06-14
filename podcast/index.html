@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Podcast</title>
+    <meta
+      name="description"
+      content="A static personal podcast blog page showing absolute and relative image paths."
+    />
+    <link rel="stylesheet" href="../styles/site.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Personal Podcast</p>
+        <h1>Linjiechun Personal Podcast</h1>
+        <p class="intro">
+          A small static blog for campus notes, learning reflections, and web
+          publishing experiments.
+        </p>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="episode">
+        <div class="episode__text">
+          <p class="section-label">Latest Episode</p>
+          <h2>Episode 01: Publish Your Voice with a Static Page</h2>
+          <p>
+            This episode introduces a simple GitHub Pages workflow: prepare the
+            content, organize image assets, and push the finished static site to
+            a remote repository.
+          </p>
+          <audio controls aria-label="Podcast sample audio">
+            <source
+              src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+              type="audio/mpeg"
+            />
+            Your browser does not support audio playback.
+          </audio>
+        </div>
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1200&q=80"
+            alt="A podcast microphone on a desk, loaded with an absolute URL"
+            width="1200"
+            height="800"
+          />
+          <figcaption>Absolute image path: an http/https image URL.</figcaption>
+        </figure>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <div>
+          <p class="section-label">Image Path Requirement</p>
+          <h2 id="gallery-title">Two Ways to Reference Images</h2>
+        </div>
+        <div class="image-grid">
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80"
+              alt="Podcast recording equipment loaded with an absolute URL"
+              width="900"
+              height="600"
+              loading="lazy"
+            />
+            <figcaption>Absolute path: <code>https://.../photo...</code></figcaption>
+          </figure>
+          <figure>
+            <img
+              src="../image/local-cover.png"
+              alt="Local personal podcast cover loaded with a relative path"
+              width="1200"
+              height="800"
+              loading="lazy"
+            />
+            <figcaption>Relative path: <code>../image/local-cover.png</code></figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Copyright 2026 Linjiechun Personal Podcast. Published with GitHub Pages.</p>
+    </footer>
+  </body>
+</html>
